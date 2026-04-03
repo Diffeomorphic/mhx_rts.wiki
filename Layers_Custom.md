@@ -1,0 +1,1 @@
+The Custom layer contains extra bones added by clothes and geografts.

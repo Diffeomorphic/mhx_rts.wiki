@@ -1,0 +1,1 @@
+Toes are parented to the tarsal bones rather than the foot. Parenting can not be changed for linked assets.
