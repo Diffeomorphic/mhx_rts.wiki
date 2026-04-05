@@ -24,4 +24,4 @@ These buttons are visible if the MHX rig has been generated with the Finger IK a
 
 ![options.png](images/1888787901-options.png)
 
-For more information about how to use these features, see the blog post on [Finger IK and Tongue IK](http:__diffeomorphic.blogspot.com_2023_04_finger-ik-and-tongue-ik.html).
+For more information about how to use these features, see the blog post on [Finger IK and Tongue IK](http://diffeomorphic.blogspot.com/2023/04/finger-ik-and-tongue-ik.html).

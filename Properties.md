@@ -19,7 +19,7 @@
 
 ### IK And Limits ###
 
-* [Rotation Limits](Properties_): Toggle FK and IK rotation limits. It may be necessary to turn these off for correct FK-IK snapping..
+* [Rotation Limits](Properties): Toggle FK and IK rotation limits. It may be necessary to turn these off for correct FK-IK snapping..
 * [Ankle IK (Left and Right)](Properties_Leg_IK_To_Angle): Use the ankle bone as IK target for leg IK rather than the IK foot.
 * [Arm IK (Left and Right)](FK-IK_Arms-Legs): IK influence for the arms.
 * [Leg IK (Left and Right)](FK-IK_Arms-Legs): IK influence for the legs.

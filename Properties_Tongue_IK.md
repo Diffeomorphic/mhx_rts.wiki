@@ -12,4 +12,4 @@ If the Tongue IK influence is one, the tongue is posed with the tongue IK joints
 
 ![tongue ik panel.png](images/3212555965-tongue_ik_panel.png)
 
-The IK influence is changed with the buttons in the [FK/IK Fingers Tongue panel](Properties_.._FK-IK_Fingers-Tongue). It can also be changed in the [Properties panel](../Properties). For more information about how to use tongue IK, see the blog post on [Finger IK and Tongue IK](http://diffeomorphic.blogspot.com/2023/04/finger-ik-and-tongue-ik.html).
+The IK influence is changed with the buttons in the [FK/IK Fingers Tongue panel](Properties_.._FK-IK_Fingers-Tongue). It can also be changed in the [Properties panel](Properties). For more information about how to use tongue IK, see the blog post on [Finger IK and Tongue IK](http://diffeomorphic.blogspot.com/2023/04/finger-ik-and-tongue-ik.html).
