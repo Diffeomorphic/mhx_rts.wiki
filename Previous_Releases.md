@@ -13,3 +13,4 @@
 * [5.0.0](https://www.dropbox.com/scl/fi/0nf018loxjpy0nbe26zpr/mhx_rts-5.0.0.zip?rlkey=dd33350oazwagkund3puqt7up)
 * [5.1.0](https://www.dropbox.com/scl/fi/op24pkdexyvrp5jnu7gae/mhx_rts-5.1.0.zip?rlkey=y3zsymz5duukmgxwmfbfjzwc2&st=uezatm0b)
 * [5.2.0](https://www.dropbox.com/scl/fi/swl13odwoqd0eu7a39avt/mhx_rts-5.2.0.zip?rlkey=8f7kypxv52vhleoy3rjns43vc&st=sdk9c8hh)
+* [5.3.0](https://www.dropbox.com/scl/fi/q00594ti1ex361b6c8r6n/mhx_rts-5.3.0.zip?rlkey=czlbf1olg9o2z8026w1hh6pbo&st=npvgyfl3)
