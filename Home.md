@@ -6,7 +6,7 @@ The script has mainly been tested with DAZ Studio 5.2.0 and Blender 3.6 on Windo
 
 ### Links to download pages ###
 
-[Stable version 5.2.0](https://www.dropbox.com/scl/fi/swl13odwoqd0eu7a39avt/mhx_rts-5.2.0.zip?rlkey=8f7kypxv52vhleoy3rjns43vc&st=sdk9c8hh)
+[Stable version 5.3.0](https://www.dropbox.com/scl/fi/q00594ti1ex361b6c8r6n/mhx_rts-5.3.0.zip?rlkey=czlbf1olg9o2z8026w1hh6pbo&st=npvgyfl3)
 
 [Previous releases](Previous_Releases)
  
