@@ -10,4 +10,5 @@
 * [Keep FK Feet Above Floor](Animation_Keep_FK_Feet_Above_Floor):
 * [Transfer FK => IK](Animation_Transfer_FK_To_IK):Transfer FK animation to IK bones.
 * [Transfer IK => FK](Animation_Transfer_IK_To_FK):Transfer IK animation to FK bones.
+* [Transfer To Links](Animation_Transfer_To_Links):Transfer IK animation to spine, finger, tongue and shaft bones. It works a bit differently from the fk-ik buttons. The latter transfer animations between the fk and ik control bones, whereas "transfer to links" is a one-way transfer to the daz bones themselves.
 * [Keep IK Feet Above Floor](Animation_Keep_IK_Feet_Above_Floor):
